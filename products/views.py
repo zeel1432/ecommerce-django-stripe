@@ -14,7 +14,9 @@ import stripe
 from products.utils import get_product, Product, load_product, load_product_by_slug, load_json_product, load_product_by_id
 from django.contrib.admin.views.decorators import staff_member_required
 from django.contrib import messages
-from stripe_python import get_products
+# from stripe_python import get_products
+import stripe
+from django.conf import settings
 
 stripe.api_key = getattr(settings, 'STRIPE_SECRET_KEY')
 
